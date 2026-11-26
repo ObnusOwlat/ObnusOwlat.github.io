@@ -28,3 +28,5 @@ dialog{border:1px solid var(--line);border-radius:14px;color:var(--ink);backgrou
 @media(max-width:390px){.demo-tag{display:none}.demo-bottom{flex-direction:column;align-items:stretch}.demo-bottom>span{white-space:normal;text-align:center}.demo-run{width:100%}.demo-heading h2{font-size:15px}.header-controls{gap:8px}.brand{font-size:14px}.concept-caption{font-size:12px}.project-copy{padding:25px}.hero-context{font-size:12px}}
 
 .language button{min-width:30px;min-height:44px}.menu-button{min-width:38px;min-height:44px;justify-content:center}
+
+.project-code-link{font-size:13px}
